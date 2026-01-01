@@ -1,0 +1,51 @@
+Gene,Symbol,Pathway,Clinical_Phase,PubMed_Count,Druggability,Description
+CD14,CD14,macrophage,Active,485,Moderate,Monocyte marker
+CD68,CD68,macrophage,Active,320,Moderate,Macrophage marker
+Nitric Oxide Synthase 2,NOS2,macrophage,Active,720,High,iNOS killing
+Arginase 1,ARG1,macrophage,Active,520,High,M2 alternative
+CD163,CD163,macrophage,Active,245,Moderate,M2 marker
+Mannose Receptor C-Type 1,MRC1,macrophage,Active,180,Moderate,CD206 M2
+Toll Like Receptor 2,TLR2,macrophage,Active,580,High,PAMP sensing
+Toll Like Receptor 4,TLR4,macrophage,Active,650,High,LPS receptor
+Toll Like Receptor 9,TLR9,macrophage,Active,420,High,DNA sensing
+Interferon Gamma,IFNG,th1_response,Protective,850,High,Th1 critical
+Interleukin-12 Subunit Alpha,IL12A,th1_response,Protective,420,High,Th1 polarization
+Interleukin-12 Subunit Beta,IL12B,th1_response,Protective,380,High,IL12p40
+T-Box Transcription Factor 21,TBX21,th1_response,Protective,285,Moderate,Tbet master
+Signal Transducer And Activator 4,STAT4,th1_response,Protective,320,High,IL12 signaling
+Tumor Necrosis Factor,TNF,th1_response,Active,1250,High,Pro-inflammatory
+Interleukin-2,IL2,th1_response,Protective,620,High,T cell growth
+Interleukin-4,IL4,th2_response,Active,650,High,Th2 cytokine
+Interleukin-10,IL10,th2_response,Active,485,High,Immunosuppressive
+Interleukin-13,IL13,th2_response,Active,520,High,Th2/M2
+GATA Binding Protein 3,GATA3,th2_response,Active,380,Moderate,Th2 master
+Signal Transducer And Activator 6,STAT6,th2_response,Active,320,High,IL4/13 signaling
+Interleukin-27,IL27,th2_response,Both,285,High,Regulatory
+NLR Family Pyrin Domain Containing 3,NLRP3,inflammasome,Active,520,High,Inflammasome
+Caspase 1,CASP1,inflammasome,Active,420,High,IL1 processing
+Interleukin-1 Beta,IL1B,inflammasome,Active,720,High,Pro-inflammatory
+Interleukin-18,IL18,inflammasome,Active,245,High,IFNg inducer
+PYD And CARD Domain Containing,PYCARD,inflammasome,Active,180,Moderate,ASC adapter
+Solute Carrier Family 11 Member 1,SLC11A1,iron_metabolism,Active,420,High,NRAMP1 iron
+Hepcidin,HAMP,iron_metabolism,Active,380,Moderate,Iron regulator
+Lactoferrin,LTF,iron_metabolism,Active,285,Moderate,Iron sequestration
+Transferrin Receptor,TFRC,iron_metabolism,Active,520,High,Iron uptake
+Ferritin Heavy Chain 1,FTH1,iron_metabolism,Active,380,Moderate,Iron storage
+Superoxide Dismutase 2,SOD2,oxidative,Protective,380,Moderate,Antioxidant
+Heme Oxygenase-1,HMOX1,oxidative,Protective,520,High,Cytoprotection
+NADPH Oxidase 2,CYBB,oxidative,Active,420,High,NOX2 ROS
+Myeloperoxidase,MPO,oxidative,Active,485,Moderate,Oxidative killing
+FAS Cell Surface Death Receptor,FAS,apoptosis,Active,420,High,Death receptor
+BCL2,BCL2,apoptosis,Active,580,High,Anti-apoptotic
+Caspase 3,CASP3,apoptosis,Active,520,High,Executioner
+Caspase 8,CASP8,apoptosis,Active,380,High,Initiator
+BCL2 Associated X,BAX,apoptosis,Active,420,Moderate,Pro-apoptotic
+Interleukin-6,IL6,inflammasome,Active,980,High,Acute phase
+C-C Motif Chemokine Ligand 2,CCL2,macrophage,Active,380,Moderate,Monocyte recruitment
+C-X-C Motif Chemokine Ligand 10,CXCL10,th1_response,Protective,420,Moderate,IP-10 T cell
+Nuclear Factor Kappa B Subunit 1,NFKB1,inflammasome,Active,850,High,Master regulator
+Hypoxia Inducible Factor 1 Alpha,HIF1A,macrophage,Active,850,High,Hypoxia/M1
+Peroxisome Proliferator Activated Receptor Gamma,PPARG,macrophage,Active,620,High,M2 polarization
+Vascular Endothelial Growth Factor A,VEGFA,macrophage,Active,650,High,Angiogenesis
+Granulocyte-Macrophage CSF,CSF2,th1_response,Protective,320,High,GM-CSF
+Interleukin-17A,IL17A,inflammasome,Active,480,High,Th17 cytokine

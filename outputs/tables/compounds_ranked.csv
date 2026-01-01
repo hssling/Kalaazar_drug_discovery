@@ -1,0 +1,22 @@
+Drug,Target,Related_Gene,pChEMBL,Phase,Evidence
+Liposomal AmB (AmBisome),Ergosterol,NOS2,9.0,4,First-line single dose
+Amphotericin B deoxycholate,Ergosterol,NOS2,8.5,4,Alternative
+Miltefosine,Membrane,NOS2,8.0,4,Oral option
+Paromomycin,Ribosomes,NOS2,7.5,4,Combination
+IFN-gamma,IFNGR,IFNG,9.0,4,Th1 boost (research)
+IL-12,IL12R,IL12A,9.0,3,Th1 polarization
+GM-CSF,CSF2R,CSF2,8.5,4,Macrophage activation
+BCG,TLR2/4,TLR2,7.0,4,Immunostimulant
+Pentoxifylline,TNF/PDE,TNF,6.2,4,Adjunct (research)
+Prednisolone,GR,IL10,7.5,4,PKDL only
+Iron supplementation,Iron,SLC11A1,5.0,4,Post-treatment
+Zinc,Immunity,IFNG,4.0,4,Adjunct
+Vitamin D,VDR,TLR2,5.5,4,Immunomodulation
+TLR7/8 agonist,TLR7/8,TLR9,8.0,2,Vaccine adjuvant
+CpG oligonucleotide,TLR9,TLR9,7.5,2,Immunostimulant
+Imiquimod,TLR7,TLR9,7.5,4,PKDL topical
+AmB + Miltefosine,Combo,NOS2,9.0,4,Short course
+AmB + Paromomycin,Combo,NOS2,9.0,4,Bihar protocol
+Blood transfusion,Anemia,FTH1,0.0,4,Severe anemia
+Nutritional rehab,General,IL2,0.0,4,Essential
+PKDL treatment,Miltefosine,NOS2,8.0,4,Prolonged course

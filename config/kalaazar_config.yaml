@@ -1,0 +1,64 @@
+# Kala-azar (Visceral Leishmaniasis) HDT Pipeline Configuration
+# Focus: Bihar Endemic Belt - Macrophage Activation
+
+project:
+  name: "Kalaazar_HDT_Pipeline"
+  version: "1.0.0"
+  author: "Siddalingaiah H S"
+  email: "hssling@yahoo.com"
+  orcid: "0000-0002-4771-8285"
+  institution: "SIMS Tumkur, Karnataka"
+
+disease:
+  name: "Kala-azar (Visceral Leishmaniasis)"
+  pathogen: "Leishmania donovani"
+  icd10: "B55.0"
+  vector: "Phlebotomus sandfly"
+  endemic_regions: "Bihar, Jharkhand, UP, West Bengal"
+  elimination_target: "2023 (extended)"
+  cfr: "5-15% if untreated"
+  annual_cases: "~12,000 (India, declining)"
+  current_treatment: "Liposomal amphotericin B (AmBisome)"
+
+gene_signature:
+  size: 50
+  source: "GEO_curated + VL_literature"
+  datasets:
+    - GSE63931   # VL human blood
+    - GSE62639   # Leishmania infection
+    - GSE22095   # Macrophage infection
+
+pathways:
+  macrophage:
+    genes: [CD14, CD68, NOS2, ARG1, CD163, MRC1, TLR2, TLR4, TLR9]
+    weight: 0.95
+  th1_response:
+    genes: [IFNG, IL12A, IL12B, TBX21, STAT4, TNF, IL2]
+    weight: 0.95
+  th2_response:
+    genes: [IL4, IL10, IL13, GATA3, STAT6, IL27]
+    weight: 0.85
+  inflammasome:
+    genes: [NLRP3, CASP1, IL1B, IL18, PYCARD]
+    weight: 0.90
+  iron_metabolism:
+    genes: [SLC11A1, HAMP, LTF, TFRC, FTH1]
+    weight: 0.85
+  oxidative:
+    genes: [SOD2, HMOX1, NOS2, NOX2, MPO]
+    weight: 0.85
+  apoptosis:
+    genes: [FAS, BCL2, CASP3, CASP8, BAX]
+    weight: 0.80
+
+clinical_phases:
+  asymptomatic: "Subclinical infection"
+  active_vl: "Fever, hepatosplenomegaly, pancytopenia"
+  pkdl: "Post-kala-azar dermal leishmaniasis"
+  relapse: "Treatment failure/relapse"
+
+output:
+  figures: 5
+  tables: 3
+  references: 35
+  word_count: 3200

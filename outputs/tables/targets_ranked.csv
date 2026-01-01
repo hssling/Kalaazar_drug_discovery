@@ -1,0 +1,51 @@
+Rank,Gene,Symbol,Pathway,Clinical_Phase,PubMed_Count,Druggability,Composite_Score
+1,Tumor Necrosis Factor,TNF,th1_response,Active,1250,High,0.9763911053992484
+2,Interferon Gamma,IFNG,th1_response,Protective,850,High,0.8456197448780849
+3,Interleukin-6,IL6,inflammasome,Active,980,High,0.8195128917216049
+4,Nitric Oxide Synthase 2,NOS2,macrophage,Active,720,High,0.8114623586894101
+5,Hypoxia Inducible Factor 1 Alpha,HIF1A,macrophage,Active,850,High,0.8022052711326426
+6,Nuclear Factor Kappa B Subunit 1,NFKB1,inflammasome,Active,850,High,0.7926859064783829
+7,Toll Like Receptor 2,TLR2,macrophage,Active,580,High,0.7729457736963615
+8,NLR Family Pyrin Domain Containing 3,NLRP3,inflammasome,Active,520,High,0.754711660931674
+9,Toll Like Receptor 4,TLR4,macrophage,Active,650,High,0.7482933375566975
+10,Interleukin-1 Beta,IL1B,inflammasome,Active,720,High,0.7477561125560264
+11,Vascular Endothelial Growth Factor A,VEGFA,macrophage,Active,650,High,0.7460098157717845
+12,Peroxisome Proliferator Activated Receptor Gamma,PPARG,macrophage,Active,620,High,0.7398889995088995
+13,Interleukin-4,IL4,th2_response,Active,650,High,0.726137523766895
+14,Interleukin-2,IL2,th1_response,Protective,620,High,0.7167364253379932
+15,Interleukin-12 Subunit Alpha,IL12A,th1_response,Protective,420,High,0.7122172287512538
+16,Arginase 1,ARG1,macrophage,Active,520,High,0.7082808404071721
+17,Interleukin-13,IL13,th2_response,Active,520,High,0.6960781985841764
+18,Transferrin Receptor,TFRC,iron_metabolism,Active,520,High,0.6852678280251351
+19,Interleukin-17A,IL17A,inflammasome,Active,480,High,0.6851349657235963
+20,BCL2,BCL2,apoptosis,Active,580,High,0.6849033763274437
+21,Interleukin-10,IL10,th2_response,Active,485,High,0.6829018942169361
+22,Caspase 1,CASP1,inflammasome,Active,420,High,0.6791503084538398
+23,Toll Like Receptor 9,TLR9,macrophage,Active,420,High,0.6760210595731411
+24,Caspase 3,CASP3,apoptosis,Active,520,High,0.6739827051047518
+25,Solute Carrier Family 11 Member 1,SLC11A1,iron_metabolism,Active,420,High,0.6686431961805926
+26,NADPH Oxidase 2,CYBB,oxidative,Active,420,High,0.6674166592377546
+27,Heme Oxygenase-1,HMOX1,oxidative,Protective,520,High,0.6672415435729708
+28,Interleukin-12 Subunit Beta,IL12B,th1_response,Protective,380,High,0.6624531711567795
+29,CD14,CD14,macrophage,Active,485,Moderate,0.6419399671797255
+30,FAS Cell Surface Death Receptor,FAS,apoptosis,Active,420,High,0.6418148411824455
+31,Signal Transducer And Activator 4,STAT4,th1_response,Protective,320,High,0.6373802268534637
+32,Signal Transducer And Activator 6,STAT6,th2_response,Active,320,High,0.6346389216174714
+33,Granulocyte-Macrophage CSF,CSF2,th1_response,Protective,320,High,0.6345810440218499
+34,Caspase 8,CASP8,apoptosis,Active,380,High,0.6276852307876805
+35,C-C Motif Chemokine Ligand 2,CCL2,macrophage,Active,380,Moderate,0.6188029684354329
+36,C-X-C Motif Chemokine Ligand 10,CXCL10,th1_response,Protective,420,Moderate,0.6179746937725821
+37,Interleukin-27,IL27,th2_response,Both,285,High,0.6150537239626508
+38,Interleukin-18,IL18,inflammasome,Active,245,High,0.6148038156867451
+39,Myeloperoxidase,MPO,oxidative,Active,485,Moderate,0.6142139673025763
+40,CD68,CD68,macrophage,Active,320,Moderate,0.5980493471801569
+41,GATA Binding Protein 3,GATA3,th2_response,Active,380,Moderate,0.5966196362857699
+42,Hepcidin,HAMP,iron_metabolism,Active,380,Moderate,0.5929539505609095
+43,BCL2 Associated X,BAX,apoptosis,Active,420,Moderate,0.5899850540449323
+44,Ferritin Heavy Chain 1,FTH1,iron_metabolism,Active,380,Moderate,0.5854618722521883
+45,T-Box Transcription Factor 21,TBX21,th1_response,Protective,285,Moderate,0.5781567662410498
+46,Superoxide Dismutase 2,SOD2,oxidative,Protective,380,Moderate,0.575867864940815
+47,CD163,CD163,macrophage,Active,245,Moderate,0.5748767188395107
+48,Lactoferrin,LTF,iron_metabolism,Active,285,Moderate,0.570019391549267
+49,Mannose Receptor C-Type 1,MRC1,macrophage,Active,180,Moderate,0.5544696044132489
+50,PYD And CARD Domain Containing,PYCARD,inflammasome,Active,180,Moderate,0.5512963868911899
